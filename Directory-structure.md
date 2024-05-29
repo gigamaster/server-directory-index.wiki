@@ -1,6 +1,6 @@
 ## Menu Tree
 
-The Tree-like is automatically generetad from the file and folder hierarchical structure. Public folder or `root directory` contains subfolders, which themselves may contain other subfolders. The result is a `Menu Tree` that helps you and users to organize and explore contents based on their relationships and categories.
+The Tree-like is automatically generetad from the folders and files hierarchical structure. Public folder or `root directory` contains subfolders, which themselves may contain other subfolders. The result is a `Menu Tree` that helps you  to organize and users to explore contents based on their relationships and categories.
 
 ### Project-centric structure
 
