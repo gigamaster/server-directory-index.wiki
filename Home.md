@@ -7,28 +7,28 @@ A quote from the [official website](https://larsjung.de/h5ai/).
 
 ## Overview
 
-The initial goal was to share a server in the local network and facilitate quick access to archives and other public files, easily downloadable from any browser, without being forced to connect. The update integrates features from forks of h5ai, with no installation required; just a configuration file. Here are some of the features it improves:
+The initial goal was to share a server in the local network and facilitate quick access to archives and other public files, easily downloadable from any browser, without being forced to connect. The update integrates features from forks of h5ai, with no installation required, just a configuration file. Here are some of the features:
 
-* breadcrumbs
+* breadcrumbs, tool bar
 * auto refresh
 * custom header and footer for each directory
 * select and download multiple files and folders
 * filter function for files and folders
 * folder size
 * localization
-* main view, breadcrumb and tree view
+* ui view density
+* tree view
 * display details
-* image preview
-* text file preview
+* preview audio, image, code, video, pdf
 * QR codes on hovering files
 * thumbnails for images, pdfs and movies
 
 These are some awesome features to improve the web server directory index!   
-Most options can be customized in config.json, more on that later.
+Most options can be customized in <code>/private/conf/config.json</code>, more on that later.
 
 ### Usage
 
-Unpack server directory index h5ai to your `/www/*.*`   
+Unpack server directory index h5ai to your `/www/public/*.*`   
 and access your `domain/public`    
 
 Whatever you drop on the Public folder will automatically   
@@ -43,7 +43,8 @@ be available on the web server and you can easily share the links.
 ### Server redirection
 
 If required by your server.
-Add the following text inside “<Directory /var/www/> </Directory>” to redirect every access from outside of the LAN to the /public/ directory.  
+Add the following text inside <code><Directory /var/www/> </Directory></code>   
+You can also redirect every access to the <code>/public/</code> directory.  
 
 ```bash
 <Directory /var/www/public/>
@@ -51,8 +52,8 @@ Add the following text inside “<Directory /var/www/> </Directory>” to redire
 </Directory>
 ```
 
-It will also redirect non existent lookups (i.e domain/unknown_doc will go to /public/)   
-Change your LAN accordingly!
+You can also redirect non existent lookups i.e <code>domain/unknown_doc</code> to the <code>/public/</code> directory.   
+Change your redirection accordingly!
 
 ### Redirection with htaccess file
 
@@ -64,8 +65,8 @@ RewriteCond %{REQUEST_URI} !^/public(.*)$
 RewriteRule $ /public/ [L,R=301]
 ```
 
-* copy the _h5ai folder to /var/www/
-* try to access domain/_h5ai with a web browser 
+* copy the _h5ai folder to /var/www/public/
+* try to access domain/public/_h5ai with a web browser 
 * you should get a “403 Forbidden” error
 
 ### Permissions
@@ -73,14 +74,14 @@ RewriteRule $ /public/ [L,R=301]
 Give access to the _h5ai directory to Apache
 
 ```bash
-chmod -R 755 /var/www/_h5ai/
+chmod -R 755 /var/www/public/_h5ai/
 ```
 
 Give write access to the cache folder of _h5ai  
 needed for some options (thumbs, zip batch download)
 
 ```bash
-chmod o+w /var/www/_h5ai/cache/
+chmod o+w /var/www/public/_h5ai/cache/
 ```
 
 Create a symlink to the Public folder.  
@@ -112,5 +113,5 @@ Everything is well documented. For example :
 * enabling QR codes
 * and much more
 
-You can edit the file also with Notepad. 
+You can edit the file <code>options.json/</code> also with Notepad. 
 There’s no need to restart the server between changes!
