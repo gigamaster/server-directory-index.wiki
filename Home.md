@@ -113,5 +113,5 @@ Everything is well documented. For example :
 * enabling QR codes
 * and much more
 
-You can edit the file <code>options.json/</code> also with Notepad. 
+You can edit the file <code>options.json</code> also with Notepad. 
 There’s no need to restart the server between changes!
