@@ -26,7 +26,7 @@ The initial goal was to share a server in the local network and facilitate quick
 These are some awesome features to improve the web server directory index!   
 Most options can be customized in <code>/private/conf/config.json</code>, more on that later.
 
-### Usage
+## Usage
 
 Unpack server directory index h5ai to your `/www/public/*.*`   
 and access your `domain/public`    
@@ -34,17 +34,26 @@ and access your `domain/public`
 Whatever you drop on the Public folder will automatically   
 be available on the web server and you can easily share the links.
 
-### Remote Server
+## Remote Server
 
 1) Download server directory index h5ai 
 2) Open WinSCP or FileZilla or any SFTP client
 3) Upload the files 
 
-### Server redirection
+## Server Index redirection
 
-If required by your server.
-Add the following text inside <code><Directory /var/www/> </Directory></code>   
+Add the public directory index to your server configuration.   
 You can also redirect every access to the <code>/public/</code> directory.  
+
+### Apache httpd 2.2/2.4
+
+In the root directory's .htaccess file add:
+
+```bash
+DirectoryIndex  index.html  index.php  /_h5ai/public/index.php
+```
+
+In httpd.conf add:
 
 ```bash
 <Directory /var/www/public/>
@@ -52,10 +61,35 @@ You can also redirect every access to the <code>/public/</code> directory.
 </Directory>
 ```
 
-You can also redirect non existent lookups i.e <code>domain/unknown_doc</code> to the <code>/public/</code> directory.   
-Change your redirection accordingly!
+### Lighttpd 1.4
+
+In lighttpd.conf add:
+
+```bash
+index-file.names += ("index.html", "index.php", "/_h5ai/public/index.php")
+```
+
+### Nginx 1.2
+
+In nginx.conf add:
+
+```bash
+index  index.html  index.php  /_h5ai/public/index.php;
+```
+
+### Cherokee 1.2
+
+In cherokee.conf add:
+
+```bash
+vserver!1!directory_index = index.html,index.php,/_h5ai/public/index.php
+```
+
 
 ### Redirection with htaccess file
+
+You can also redirect non existent lookups i.e <code>domain/unknown_doc</code> to the <code>/public/</code> directory.   
+Change your redirection accordingly!
 
 ```bash
 RewriteEngine On
