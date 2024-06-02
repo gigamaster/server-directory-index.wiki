@@ -1,6 +1,4 @@
-# File Extensions
-
-### Developer Files by popularity 1/4
+### Developer Files by popularity 1/5
 
 <table>
 <thead>
