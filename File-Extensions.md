@@ -1,3 +1,7 @@
+> Theme icons for each extension is a cumbersome process and time-consuming.   
+> Find the most used extensions in your project to customize your icon set.
+
+
 <table border="0" cellpadding="2" cellspacing="0">
   <thead>
     <tr>
