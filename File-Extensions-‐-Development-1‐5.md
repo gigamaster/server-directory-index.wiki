@@ -1,5 +1,3 @@
-### Developer Files by popularity 1/5
-
 <table>
 <thead>
 <tr>
