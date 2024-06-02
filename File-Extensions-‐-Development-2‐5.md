@@ -1,4 +1,3 @@
-# File Extensions
 ### Developer Files by popularity 2/5
 
 <table>
