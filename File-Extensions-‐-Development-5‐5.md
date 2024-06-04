@@ -109,7 +109,7 @@
 <tr><td><code>sbproj</code></td><td>OpenGL Shader Builder Project</td></tr>
 <tr><td><code>lit</code></td><td>Literate Haskell Script</td></tr>
 <tr><td><code>scriptsuite</code></td><td>AppleScript Script Suite File</td></tr>
-<tr><td><code>ssc</code></td><td>SourceSafe Status File</td><td>1.8</span></td></tr>
+<tr><td><code>ssc</code></td><td>SourceSafe Status File</td></tr>
 <tr><td><code>jpx</code></td><td>JBuilder Project</td></tr>
 <tr><td><code>deviceids</code></td><td>Device Identification FIle</td></tr>
 <tr><td><code>gmd</code></td><td>Game Maker Program Code</td></tr>
