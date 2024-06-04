@@ -1,11 +1,21 @@
 The directory `/public/images/themes` contain any themes you add.   
 Note there are only icon themes supported.   
 The folder structure is: `<theme-name>/<type>.<ext>`,
-with `<ext>` one of `svg`, `png` or `jpg` after the prefix:
+with `<ext>` after the prefix:
+
+* `ar-` and archive extension
+* `audio` audio files
+* `bin` executable
+* `file` default icon
+* `folder` default folder
+* `folder-page` folder with index
+* `img-` and archive extension
+* `txt-` code source extension
+* `x-` extensions from an array or without preview
 
 ```js
 ar-zip.svg   // ar for archive - zip
-txt-css.svg // txt to preview code
+txt-css.svg // txt to preview CSS code
 x-doc.svg  // x for array : *.doc", "*.docx", "*.odm", "*.odt", "*.ott"
 ```
 
