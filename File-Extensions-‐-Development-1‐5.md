@@ -100,5 +100,5 @@
 <tr><td><code>entitlements</code></td><td>Mac App Sandboxing Entitlements File</td></tr>
 </tbody>
 <tfoot>
-<tr><td>Page</td><td>1/4</td></tfoot>
+<tr><td>Page</td><td>1/5</td></tfoot>
 </table>
