@@ -61,6 +61,15 @@ In httpd.conf add:
 </Directory>
 ```
 
+PDF.js requires Apache to serve <code>.mjs</code> modules files.   
+Add the mime type to the <code>.htaccess</code> file in your root directory where index.html can be accessed:
+
+```bash
+<IfModule mod_mime.c>
+  AddType text/javascript js mjs
+</IfModule>
+```
+
 ### Lighttpd 1.4
 
 In lighttpd.conf add:
@@ -75,6 +84,23 @@ In nginx.conf add:
 
 ```bash
 index  index.html  index.php  /_h5ai/public/index.php;
+```
+PDF.js requires Nginx entry for the <code>mjs</code> file extension. Otherwise modules files will be served as application/octet-stream instead of application/javascript.
+
+[https://github.com/nginx/nginx/blob/master/conf/mime.types](https://github.com/nginx/nginx/blob/master/conf/mime.types)
+
+The MIME type for mjs files can be explicitly included in server configuration:
+
+```bash
+server
+{
+    include mime.types;
+    types 
+    {
+        application/javascript mjs;
+    }
+    ...       
+}
 ```
 
 ### Cherokee 1.2
@@ -131,7 +157,7 @@ Enables the autoindex function of Apache for Directory Listing
 a2enmod autoindex
 ```
 
-Eestart Apache server to enable customization  
+Restart Apache server to enable customization  
  
 ```bash
 /etc/init.d/apache2 restart
