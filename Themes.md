@@ -36,7 +36,7 @@ You can customize `types.json` to include icon themes e.g.:
     "txt-json":         { "glob": ["*.json"] },
     "txt-less":         { "glob": ["*.less"] },
     "txt-log":          { "glob": ["*.log", "changelog*"] },
-    "txt-md":           { "glob": ["*.markdown", "*.md"] },
+    "txt-md":           { "glob": ["*.markdown", "*.md", "*.mdx"] },
 ```
 
 ## Resources SVG Icons and Symbols
