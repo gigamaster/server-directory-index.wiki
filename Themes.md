@@ -44,6 +44,19 @@ You can customize `types.json` to include icon themes e.g.:
 You can easily find SVG icons of file extensions to include in your themes.   
 Here some GitHub repos:
 
+
+* Eva Icons pack of more than 480 Open Source icons   
+[https://akveo.github.io/eva-icons/](https://akveo.github.io/eva-icons/)
+* Feather Icons    
+[https://feathericons.com/](https://feathericons.com/)
+* Figma 4,000 Free Icons - Open Source Icon set   
+[Streamline](https://www.figma.com/community/file/1250041133606945841/4-000-free-icons-open-source-icon-set)
+* Hero icons   
+[https://heroicons.com/](https://heroicons.com/)
+* Iconify   
+[https://iconify.design/](https://iconify.design/)
+* Exclusive collection of free icons for commercial projects without attribution   
+[https://uxwing.com/](https://uxwing.com/)
 * Material Icon Theme   
 [https://github.com/PKief/vscode-material-icon-theme](https://github.com/PKief/vscode-material-icon-theme)
 * vscode-icons   
